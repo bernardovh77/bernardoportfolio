@@ -144,18 +144,18 @@ export const revBench = {
   status: { en: "In development", pt: "Em desenvolvimento" } satisfies Localized,
   updated: { en: "November 2026", pt: "novembro de 2026" } satisfies Localized,
   summary: {
-    en: "A combustion engine test bench in the browser. Pick an engine, change its displacement, compression, cams, headers and exhaust, and hear and see the difference in real time. The sound comes from a physics simulation of the gas moving through the engine, not from recordings.",
-    pt: "Uma bancada de testes de motores a combustão no navegador. Escolha um motor, mude cilindrada, compressão, comandos, coletores e escape, e ouça e veja a diferença em tempo real. O som vem de uma simulação física do gás passando pelo motor, não de gravações.",
+    en: "A combustion engine test bench, built as a desktop app: Windows first, then macOS and Linux. Pick an engine, change its displacement, compression, cams, headers and exhaust, and hear and see the difference in real time. The sound comes from a physics simulation of the gas moving through the engine, not from recordings.",
+    pt: "Uma bancada de testes de motores a combustão, feita como app de desktop: primeiro para Windows, depois para macOS e Linux. Escolha um motor, mude cilindrada, compressão, comandos, coletores e escape, e ouça e veja a diferença em tempo real. O som vem de uma simulação física do gás passando pelo motor, não de gravações.",
   } satisfies Localized,
-  /** Roadmap stages done, out of the ones needed for the first release */
-  stages: { done: 53, total: 109 },
+  /** Roadmap stages done (some with a part still open), out of the ones needed for the first release */
+  stages: { done: 105, total: 149 },
   next: {
-    en: "Next up: the engine running live in the browser",
-    pt: "Próximo passo: o motor rodando ao vivo no navegador",
+    en: "Next up: a professional exhaust with every part modelled, and the sound matched to a real car's recording",
+    pt: "Próximo passo: um escape profissional, com cada peça modelada, e o som comparado à gravação de um carro de verdade",
   } satisfies Localized,
   /** The roadmap's phases, in order; `current` is the one being worked on */
   phases: [
-    { en: "Engine in the browser", pt: "Motor no navegador" },
+    { en: "Desktop app", pt: "App de desktop" },
     { en: "Real-engine sound", pt: "Som de motor real" },
     { en: "3D engine", pt: "Motor em 3D" },
     { en: "Turbo", pt: "Turbo" },
@@ -163,45 +163,49 @@ export const revBench = {
     { en: "More engines", pt: "Mais motores" },
     { en: "Release", pt: "Lançamento" },
   ] satisfies Localized[],
-  current: 0,
+  current: 1,
   /** What already works */
   today: [
     {
-      en: "Five preset engines: inline-4, inline-6, cross-plane and flat-plane V8, and a boxer four, each with a researched exhaust.",
-      pt: "Cinco motores prontos: 4 em linha, 6 em linha, V8 cross-plane e flat-plane e um boxer de quatro, cada um com um escape pesquisado.",
+      en: "Seven engines ready to play: inline-4, inline-6, cross-plane and flat-plane V8, a boxer four, a Ferrari 458 Italia and my own VW Polo 1.0 TSI, each with a researched exhaust.",
+      pt: "Sete motores prontos: 4 em linha, 6 em linha, V8 cross-plane e flat-plane, um boxer de quatro, uma Ferrari 458 Italia e o meu próprio VW Polo 1.0 TSI, cada um com um escape pesquisado.",
     },
     {
-      en: "The sound rendered the way a listener hears it: behind the car, beside it, or from the driver's seat.",
-      pt: "O som renderizado como quem ouve: atrás do carro, ao lado dele ou no banco do motorista.",
+      en: "The engine running live in the app: start it, idle, and rev it with the keyboard or a game controller, with live gauges and a dyno.",
+      pt: "O motor rodando ao vivo no app: dê a partida, deixe em marcha lenta e acelere pelo teclado ou por um controle, com instrumentos ao vivo e um dinamômetro.",
     },
     {
-      en: "Physics from the gas up: cams, valves, combustion, a rev limiter, and pressure waves running through the pipes.",
-      pt: "Física a partir do gás: comandos, válvulas, combustão, corte de giro e ondas de pressão correndo pelos tubos.",
+      en: "An editor for the engine, intake and exhaust, with layouts from inline engines up to eight cylinders to V16s, and builds saved by name.",
+      pt: "Um editor de motor, admissão e escape, com configurações que vão de motores em linha de até oito cilindros a V16, e montagens salvas com nome.",
     },
     {
-      en: "251 native tests and almost 5 million checks.",
-      pt: "251 testes nativos e quase 5 milhões de verificações.",
+      en: "Sound from the physics: pressure waves in the pipes, a rev limiter with a 2-step, leaks and cutouts in the exhaust, all heard from wherever you stand around the car.",
+      pt: "Som vindo da física: ondas de pressão nos tubos, corte de giro com 2-step, vazamentos e válvulas no escape, tudo ouvido de onde você estiver em volta do carro.",
+    },
+    {
+      en: "402 native tests, run on Windows and Linux on every push.",
+      pt: "402 testes nativos, rodando no Windows e no Linux a cada push.",
     },
   ] satisfies Localized[],
-  /** On the dyno: the simulation's peaks against the real engines' published ones */
+  /** On the dyno: the simulation's peaks (rb_cli dyno, 2026-12-01) against the real engines' published ones */
   dyno: [
     {
       engine: { en: "2.0 L inline-4", pt: "2.0 L 4 em linha" },
       real: "Toyota 1AZ-FE",
-      torque: [188, 190],
-      power: [113, 108],
+      torque: [181, 190],
+      power: [104, 108],
     },
     {
       engine: { en: "3.0 L inline-6", pt: "3.0 L 6 em linha" },
       real: "BMW M54B30",
-      torque: [297, 300],
-      power: [167, 170],
+      torque: [289, 300],
+      power: [157, 170],
     },
     {
       engine: { en: "2.0 L flat-4", pt: "2.0 L boxer 4" },
       real: "Subaru FB20",
-      torque: [188, 196],
-      power: [112, 110],
+      torque: [181, 196],
+      power: [105, 110],
     },
   ] satisfies {
     engine: Localized;
@@ -209,7 +213,7 @@ export const revBench = {
     torque: [number, number];
     power: [number, number];
   }[],
-  stack: ["C11", "WebAssembly", "AudioWorklet", "TypeScript", "Vite"],
+  stack: ["C11", "miniaudio", "Electron", "Svelte", "TypeScript"],
 };
 
 export type JourneyEntry = {
