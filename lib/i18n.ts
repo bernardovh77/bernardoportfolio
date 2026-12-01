@@ -1,6 +1,6 @@
 /**
  * Interface text in both languages.
- * Your personal content (bio, projects, skills, journey) lives in lib/content.ts.
+ * Your personal content (bio, skills, journey) lives in lib/content.ts.
  */
 
 export const LANGS = ["en", "pt"] as const;
@@ -27,7 +27,6 @@ const en = {
   nav: {
     about: "About",
     skills: "Skills",
-    work: "Work",
     journey: "Journey",
     contact: "Contact",
     menu: "Menu",
@@ -35,7 +34,7 @@ const en = {
     language: "Language",
   },
   hero: {
-    primaryCta: "See my work",
+    primaryCta: "See my project",
     secondaryCta: "Get in touch",
     scroll: "Scroll to explore",
   },
@@ -46,7 +45,6 @@ const en = {
       role: "Role",
       base: "Base",
       languages: "Languages",
-      focus: "Focus",
       id: "ID",
     },
   },
@@ -55,13 +53,6 @@ const en = {
     intro: "The tools I reach for, and how well I know each one.",
     tiers: ["Learning", "Comfortable", "Daily driver"],
     legend: "Tier",
-  },
-  work: {
-    title: "Selected work",
-    intro: "A few things I've built recently, from side projects to coursework.",
-    code: "Code",
-    live: "Live site",
-    of: "of",
   },
   redline: {
     kicker: "Sector D-04 · Night session",
@@ -239,7 +230,6 @@ const pt: UiStrings = {
   nav: {
     about: "Sobre",
     skills: "Habilidades",
-    work: "Projetos",
     journey: "Trajetória",
     contact: "Contato",
     menu: "Menu",
@@ -247,7 +237,7 @@ const pt: UiStrings = {
     language: "Idioma",
   },
   hero: {
-    primaryCta: "Ver projetos",
+    primaryCta: "Ver meu projeto",
     secondaryCta: "Fale comigo",
     scroll: "Role para explorar",
   },
@@ -258,7 +248,6 @@ const pt: UiStrings = {
       role: "Função",
       base: "Base",
       languages: "Idiomas",
-      focus: "Foco",
       id: "ID",
     },
   },
@@ -267,14 +256,6 @@ const pt: UiStrings = {
     intro: "As ferramentas que eu uso e o quanto domino cada uma.",
     tiers: ["Aprendendo", "Confortável", "Uso diário"],
     legend: "Nível",
-  },
-  work: {
-    title: "Projetos em destaque",
-    intro:
-      "Algumas coisas que construí recentemente, de projetos pessoais a trabalhos da faculdade.",
-    code: "Código",
-    live: "Ver online",
-    of: "de",
   },
   redline: {
     kicker: "Setor D-04 · Sessão noturna",

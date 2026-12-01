@@ -16,7 +16,7 @@ const LETTERS = Array.from(profile.name.toUpperCase()).map((char, index) => ({
 }));
 
 export function Hero() {
-  const { t, lang } = useExperience();
+  const { t, lang, travelTo } = useExperience();
 
   return (
     <section id="top" className="hero" aria-labelledby="hero-title">
@@ -53,9 +53,9 @@ export function Hero() {
         <p className="hero__intro">{profile.intro[lang]}</p>
 
         <div className="hero__actions">
-          <a className="btn btn--primary" href="#work">
+          <button type="button" className="btn btn--primary" onClick={() => travelTo("redline")}>
             <span>{t.hero.primaryCta}</span>
-          </a>
+          </button>
           <a className="btn btn--ghost" href="#contact">
             <span>{t.hero.secondaryCta}</span>
           </a>

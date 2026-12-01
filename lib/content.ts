@@ -13,35 +13,27 @@ export const profile = {
   name: "Bernardo",
   handle: "bernardovh77",
   role: {
-    en: "Fullstack developer",
-    pt: "Desenvolvedor fullstack",
+    en: "Developer in training",
+    pt: "Desenvolvedor em formação",
   } satisfies Localized,
   status: {
     en: "Open to internships",
     pt: "Aberto a estágios",
   } satisfies Localized,
   intro: {
-    en: "I build web apps end to end, from the database to the last pixel. Computer Science student, looking for my first internship.",
-    pt: "Construo aplicações web de ponta a ponta, do banco de dados ao último pixel. Estudante de Ciência da Computação em busca do primeiro estágio.",
+    en: "Hi, and welcome! This is my portfolio, a laid-back place where you can get to know a little more about me and the things I like. Stay as long as you want, and don't forget to enjoy the vibe.",
+    pt: "Olá, seja bem-vindo! Este é o meu portfólio, um lugar tranquilo onde você pode conhecer um pouco mais sobre mim e sobre os meus gostos. Fique o tempo que quiser e não se esqueça de curtir a vibe.",
   } satisfies Localized,
   bio: [
     {
-      en: "I'm a Computer Science student who fell for the web the first time I saw my code show up in a browser. Since then I've been learning how every layer fits together: interfaces, APIs, databases and the deploy that puts it all online.",
-      pt: "Sou estudante de Ciência da Computação e me apaixonei pela web na primeira vez que vi meu código aparecer no navegador. Desde então venho aprendendo como cada camada se encaixa: interfaces, APIs, bancos de dados e o deploy que coloca tudo no ar.",
-    },
-    {
-      en: "Right now I'm focused on React, Next.js and TypeScript, and I'm exploring 3D on the web (this site is my playground). I like clean code, fast pages and projects that people actually use.",
-      pt: "Hoje meu foco é React, Next.js e TypeScript, e estou explorando 3D na web (este site é meu laboratório). Gosto de código limpo, páginas rápidas e projetos que as pessoas realmente usam.",
+      en: "I'm a Computer Science student, and since high school I've been learning concepts and finding out how much I enjoy programming and the many possibilities that algorithms open up. Today I use my degree to push my learning further and put everything into practice, both in university projects and in my personal project, and I'm looking for my first internship.",
+      pt: "Sou estudante de Ciência da Computação e, desde o ensino médio, venho aprendendo conceitos e descobrindo o meu gosto pela programação e pelas diversas possibilidades que os algoritmos oferecem. Hoje uso o curso para impulsionar o meu aprendizado e colocar tudo em prática, tanto em projetos da faculdade quanto no meu projeto pessoal, e estou em busca do meu primeiro estágio.",
     },
   ] satisfies Localized[],
   base: { en: "Brazil", pt: "Brasil" } satisfies Localized,
   languages: {
     en: "Portuguese, English",
     pt: "Português, inglês",
-  } satisfies Localized,
-  focus: {
-    en: "Web apps, APIs, 3D on the web",
-    pt: "Apps web, APIs, 3D na web",
   } satisfies Localized,
 };
 
@@ -134,72 +126,6 @@ export const skillGroups: SkillGroup[] = [
       { name: "VS Code", tier: 2 },
       { name: "Vercel", tier: 2 },
     ],
-  },
-];
-
-export type Project = {
-  id: string;
-  title: string;
-  year: string;
-  summary: Localized;
-  stack: string[];
-  /** Link to the source code (leave empty to hide the button) */
-  repo?: string;
-  /** Link to the live site (leave empty to hide the button) */
-  live?: string;
-  /** Which generated cover art to use */
-  art: "skyline" | "orbit" | "wave" | "grid";
-};
-
-export const projects: Project[] = [
-  {
-    id: "portfolio",
-    title: "Neon Portfolio",
-    year: "2026",
-    summary: {
-      en: "This site. A 3D portfolio with four districts you can travel between, built with Next.js, React Three Fiber and custom shaders.",
-      pt: "Este site. Um portfólio 3D com quatro distritos para visitar, feito com Next.js, React Three Fiber e shaders próprios.",
-    },
-    stack: ["Next.js", "Three.js", "GSAP", "TypeScript"],
-    repo: "https://github.com/bernardovh77/bernardoportfolio",
-    live: "https://bernardoportfolio-bay.vercel.app",
-    art: "skyline",
-  },
-  {
-    id: "ledger",
-    title: "Pocket Ledger",
-    year: "2026",
-    summary: {
-      en: "Placeholder project. A personal finance dashboard that turns bank exports into clear monthly charts.",
-      pt: "Projeto de exemplo. Um painel de finanças pessoais que transforma extratos em gráficos mensais claros.",
-    },
-    stack: ["React", "Node.js", "PostgreSQL"],
-    repo: "https://github.com/bernardovh77",
-    art: "grid",
-  },
-  {
-    id: "studygroup",
-    title: "Study Sync",
-    year: "2025",
-    summary: {
-      en: "Placeholder project. Helps classmates find study partners by course and schedule, with real-time chat.",
-      pt: "Projeto de exemplo. Ajuda colegas a encontrar parceiros de estudo por matéria e horário, com chat em tempo real.",
-    },
-    stack: ["Next.js", "TypeScript", "Prisma"],
-    repo: "https://github.com/bernardovh77",
-    art: "orbit",
-  },
-  {
-    id: "visualizer",
-    title: "Algo Visualizer",
-    year: "2025",
-    summary: {
-      en: "Placeholder project. Watch sorting and pathfinding algorithms run step by step, with adjustable speed.",
-      pt: "Projeto de exemplo. Veja algoritmos de ordenação e busca de caminhos rodando passo a passo, com velocidade ajustável.",
-    },
-    stack: ["TypeScript", "Canvas API"],
-    repo: "https://github.com/bernardovh77",
-    art: "wave",
   },
 ];
 

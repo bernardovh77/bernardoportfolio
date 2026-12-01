@@ -8,7 +8,7 @@ import { useExperience } from "@/components/experience/ExperienceProvider";
 import { CloseIcon, ExitIcon, LogoMark, MenuIcon } from "./Icons";
 import { LangSwitch } from "./LangSwitch";
 
-export const SECTION_IDS = ["about", "skills", "work", "journey", "contact"] as const;
+export const SECTION_IDS = ["about", "skills", "journey", "contact"] as const;
 type SectionId = (typeof SECTION_IDS)[number];
 
 /** Highlights the nav link of the section currently in view. */

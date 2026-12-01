@@ -21,7 +21,14 @@ function Avatar({ name }: { name: string }) {
         </pattern>
       </defs>
       <rect x="0" y="0" width="120" height="140" fill="var(--abyss)" />
-      <image href="/images/profile.jpg" x="0" y="0" width="120" height="140" preserveAspectRatio="xMidYMid slice" />
+      <image
+        href="/images/profile.jpg"
+        x="0"
+        y="0"
+        width="120"
+        height="140"
+        preserveAspectRatio="xMidYMid slice"
+      />
       <rect x="0" y="0" width="120" height="140" fill="url(#avatar-tint)" />
       <rect x="0" y="0" width="120" height="140" fill="url(#avatar-scan)" />
       <path
@@ -86,10 +93,6 @@ function IdCard() {
               </div>
             ))}
           </dl>
-        </div>
-        <div className="id-card__focus">
-          <span>{t.about.card.focus}</span>
-          <p>{profile.focus[lang]}</p>
         </div>
         <div className="id-card__footer">
           <span className="id-card__barcode" aria-hidden="true" />

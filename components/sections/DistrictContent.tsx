@@ -10,7 +10,6 @@ import { Hero } from "./Hero";
 import { Journey } from "./Journey";
 import { RedlinePage } from "./RedlinePage";
 import { Skills } from "./Skills";
-import { Work } from "./Work";
 
 /**
  * The page content. Megacity, the desert and the ocean share the same sections;
@@ -33,7 +32,6 @@ export function DistrictContent() {
         <Hero />
         <About />
         <Skills />
-        <Work />
         <Journey />
         <Contact />
       </main>
